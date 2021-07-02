@@ -3,7 +3,7 @@ Welcome to the name-sorter wiki!
 # What name-sorter does
 
 name-sorter accepts the path for a text file in the console command and parses these names into alphabetical order, by last name. 
-The results are printed to the console window and written to a new text fie, sorted-names-list.txt.
+The results are printed to the console window and written to a new text file, sorted-names-list.txt.
 
 # How To Run 
 
